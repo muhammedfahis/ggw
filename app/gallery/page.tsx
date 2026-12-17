@@ -16,45 +16,45 @@ const galleryImages: GalleryImage[] = [
     {
         src: "/assets/gallery/cop31/cop31-1.webp",
         alt: "Great Green Wall Day at Africa@COP31",
-        category: "COP31",
+        category: "Conference",
         caption: "Panelists at the Africa@COP31 pavilion in Antalya for Great Green Wall Day: From Evidence and Innovation to Investment at Scale."
     },
     {
         src: "/assets/gallery/cop31/cop31-2.webp",
         alt: "Great Green Wall Day Panel",
-        category: "COP31",
+        category: "Conference",
         caption: "Panel discussion with partners from the African Union, AfDB, UNECA, AUDA-NEPAD and Afreximbank."
     },
     {
         src: "/assets/gallery/cop31/cop31-3.webp",
         alt: "Moderated Discussion at COP31",
-        category: "COP31",
+        category: "Conference",
         caption: "Speakers discussing how to turn Africa's climate commitments into investment."
     },
     {
         src: "/assets/gallery/cop31/cop31-4.webp",
         objectPosition: "center 15%",
         alt: "Opening Remarks at COP31",
-        category: "COP31",
+        category: "Conference",
         caption: "Opening remarks for Great Green Wall Day at the Africa@COP31 pavilion."
     },
     {
         src: "/assets/gallery/cop31/cop31-5.webp",
         alt: "Great Green Wall Day Keynote",
-        category: "COP31",
+        category: "Conference",
         caption: "Making the case for scaling investment in the Great Green Wall."
     },
     {
         src: "/assets/gallery/cop31/cop31-6.webp",
         objectPosition: "center 15%",
         alt: "Panel Contribution at COP31",
-        category: "COP31",
+        category: "Conference",
         caption: "Sharing perspectives on moving from evidence and innovation to investment at scale."
     },
     {
         src: "/assets/gallery/cop31/cop31-7.webp",
         alt: "Great Green Wall Day Speakers",
-        category: "COP31",
+        category: "Conference",
         caption: "Speakers and partners together after the Great Green Wall Day session at COP31 in Antalya, Türkiye."
     },
     {
@@ -467,7 +467,7 @@ const galleryImages: GalleryImage[] = [
     },
 ];
 
-const categories = ["All", "COP31", "Summit", "Conference", "Policy", "Investment", "Innovation", "Science", "Community"];
+const categories = ["All", "Summit", "Conference", "Policy", "Investment", "Innovation", "Science", "Community"];
 
 export default function GalleryPage() {
     const [isLoaded, setIsLoaded] = useState(false);
